@@ -1,0 +1,3 @@
+M001:Pizza:Italian:20.00
+M002:Sushi:Japanese:15.00
+M003:Burger:American:12.50
